@@ -1,0 +1,782 @@
+[
+    {
+        "topic": "Scietific Insights","mark":50,
+        "passage": "Photosynthesis is a vital process in the plant kingdom where green plants, algae, and some bacteria convert light energy into chemical energy. This process occurs in chloroplasts, the cellular organelles responsible for capturing sunlight. During photosynthesis, carbon dioxide and water are combined to produce glucose and oxygen. This glucose serves as a primary energy source for the plant, while the released oxygen is essential for supporting life on Earth.",
+        "questions": [
+            {
+                "question": "What is photosynthesis?",
+                "answer": "Photosynthesis is the process where plants, algae, and some bacteria convert light energy into chemical energy, occurring in chloroplasts."
+            },
+            {
+                "question": "Where does photosynthesis take place?",
+                "answer": "Photosynthesis takes place in chloroplasts, the cellular organelles responsible for capturing sunlight."
+            },
+            {
+                "question": "What are the products of photosynthesis?",
+                "answer": "The products of photosynthesis are glucose (a primary energy source for the plant) and oxygen."
+            },
+            {
+                "question": "Why is photosynthesis essential for plants?",
+                "answer": "Photosynthesis is essential for plants because it provides them with a primary energy source in the form of glucose."
+            },
+            {
+                "question": "How does photosynthesis contribute to supporting life on Earth?",
+                "answer": "Photosynthesis contributes to supporting life on Earth by releasing oxygen, which is vital for many living organisms."
+            }
+        ]
+    },
+    {
+        "topic": "Scietific Insights","mark":50,
+        "passage": "Newton's laws of motion are fundamental principles that describe the motion of objects. The first law, also known as the law of inertia, states that an object at rest will stay at rest, and an object in motion will stay in motion unless acted upon by an external force. The second law defines the relationship between an object's mass, acceleration, and force applied. The third law states that for every action, there is an equal and opposite reaction.",
+        "questions": [
+            {
+                "question": "What is Newton's first law of motion?",
+                "answer": "Newton's first law, the law of inertia, states that an object at rest will stay at rest, and an object in motion will stay in motion unless acted upon by an external force."
+            },
+            {
+                "question": "What does Newton's second law describe?",
+                "answer": "Newton's second law describes the relationship between an object's mass, acceleration, and the force applied to it."
+            },
+            {
+                "question": "What is the third law of motion according to Newton?",
+                "answer": "Newton's third law states that for every action, there is an equal and opposite reaction."
+            },
+            {
+                "question": "How is inertia related to Newton's laws?",
+                "answer": "Inertia is related to Newton's laws through the first law, which describes an object's tendency to stay at rest or in motion."
+            },
+            {
+                "question": "In simple terms, what does Newton's second law state?",
+                "answer": "In simple terms, Newton's second law states that the force applied to an object is equal to the mass of the object multiplied by its acceleration."
+            }
+        ]
+    },
+    {
+        "topic": "Scietific Insights","mark":50,
+        "passage": "The periodic table is a tabular arrangement of chemical elements, organized based on their atomic number and recurring chemical properties. Elements in the same column, known as groups, share similar characteristics. The rows, called periods, represent the increasing order of atomic numbers. Each element is denoted by its symbol, and the table provides valuable information about an element's properties and relationships with other elements.",
+        "questions": [
+            {
+                "question": "What is the periodic table?",
+                "answer": "The periodic table is a tabular arrangement of chemical elements, organized based on their atomic number and recurring chemical properties."
+            },
+            {
+                "question": "What does the position of an element in the periodic table indicate?",
+                "answer": "The position of an element in the periodic table indicates its atomic number and recurring chemical properties."
+            },
+            {
+                "question": "What are groups in the periodic table?",
+                "answer": "Groups in the periodic table are columns where elements share similar characteristics."
+            },
+            {
+                "question": "How are periods defined in the periodic table?",
+                "answer": "Periods in the periodic table represent the increasing order of atomic numbers."
+            },
+            {
+                "question": "What information does the periodic table provide about an element?",
+                "answer": "The periodic table provides valuable information about an element's properties and its relationships with other elements."
+            }
+        ]
+    },
+    {
+        "topic": "Scietific Insights","mark":70,
+        "passage": "Black holes are regions in space where gravity is so strong that nothing, not even light, can escape their gravitational pull. They are formed when massive stars undergo gravitational collapse. The boundary surrounding a black hole is called the event horizon. Despite their mysterious nature, black holes play a crucial role in shaping the structure of galaxies and influencing the dynamics of celestial bodies in their vicinity.",
+        "questions": [
+            {
+                "question": "What are black holes?",
+                "answer": "Black holes are regions in space where gravity is so strong that nothing, not even light, can escape their gravitational pull."
+            },
+            {
+                "question": "How are black holes formed?",
+                "answer": "Black holes are formed when massive stars undergo gravitational collapse."
+            },
+            {
+                "question": "What is the event horizon of a black hole?",
+                "answer": "The event horizon of a black hole is the boundary surrounding it, beyond which nothing can escape its gravitational pull."
+            },
+            {
+                "question": "Why are black holes considered mysterious?",
+                "answer": "Black holes are considered mysterious because of their ability to trap even light, making them invisible to direct observation."
+            },
+            {
+                "question": "What role do black holes play in the cosmos?",
+                "answer": "Black holes play a crucial role in shaping the structure of galaxies and influencing the dynamics of celestial bodies in their vicinity."
+            }
+        ]
+    },
+    {
+        "topic": "Scietific Insights","mark":70,
+        "passage": "Climate change refers to long-term changes in temperature, precipitation, and other atmospheric conditions on Earth. Human activities, such as burning fossil fuels and deforestation, contribute to the increase in greenhouse gases, leading to global warming. The impacts of climate change include rising sea levels, extreme weather events, and disruptions to ecosystems. Mitigation and adaptation strategies are essential to address and minimize the adverse effects of climate change.",
+        "questions": [
+            {
+                "question": "What is climate change?",
+                "answer": "Climate change refers to long-term changes in temperature, precipitation, and other atmospheric conditions on Earth."
+            },
+            {
+                "question": "What contributes to global warming?",
+                "answer": "Human activities, such as burning fossil fuels and deforestation, contribute to the increase in greenhouse gases, leading to global warming."
+            },
+            {
+                "question": "What are the impacts of climate change?",
+                "answer": "The impacts of climate change include rising sea levels, extreme weather events, and disruptions to ecosystems."
+            },
+            {
+                "question": "Why is mitigation important in addressing climate change?",
+                "answer": "Mitigation is important in addressing climate change because it involves efforts to reduce or prevent the emission of greenhouse gases, thereby minimizing their impact on the climate."
+            },
+            {
+                "question": "What are adaptation strategies in the context of climate change?",
+                "answer": "Adaptation strategies involve making adjustments to social, economic, and environmental practices to minimize the adverse effects of climate change."
+            }
+        ]
+    },
+    {
+        "topic": "Historical Insights","mark":50,
+        "passage": "The Renaissance was a period of cultural and intellectual rebirth in Europe, spanning roughly from the 14th to the 17th century. It marked a revival of interest in classical art, literature, and learning. The invention of the printing press by Johannes Gutenberg played a pivotal role in spreading ideas and knowledge during this era. Artists like Leonardo da Vinci and Michelangelo made significant contributions to the flourishing art scene, while thinkers like Copernicus and Galileo challenged traditional views in the field of science.",
+        "questions": [
+            {
+                "question": "When did the Renaissance take place?",
+                "answer": "The Renaissance took place roughly from the 14th to the 17th century."
+            },
+            {
+                "question": "What characterized the Renaissance?",
+                "answer": "The Renaissance was characterized by a revival of interest in classical art, literature, and learning."
+            },
+            {
+                "question": "Who invented the printing press, and what impact did it have?",
+                "answer": "Johannes Gutenberg invented the printing press, which played a pivotal role in spreading ideas and knowledge during the Renaissance."
+            },
+            {
+                "question": "Name two artists who made significant contributions during the Renaissance.",
+                "answer": "Leonardo da Vinci and Michelangelo made significant contributions to the flourishing art scene during the Renaissance."
+            },
+            {
+                "question": "Which two scientists challenged traditional views in the field of science during the Renaissance?",
+                "answer": "Copernicus and Galileo challenged traditional views in the field of science during the Renaissance."
+            }
+        ]
+    },
+    {
+        "topic": "Historical Insights","mark":50,
+        "passage": "The Industrial Revolution, which began in the late 18th century, marked a significant shift in economic and social structures. It was characterized by the transition from agrarian and manual labor-based economies to industrial and machine-based production. Inventions like the steam engine and the spinning jenny revolutionized manufacturing processes. This period also witnessed urbanization, as people moved from rural areas to cities in search of employment in factories.",
+        "questions": [
+            {
+                "question": "When did the Industrial Revolution start?",
+                "answer": "The Industrial Revolution began in the late 18th century."
+            },
+            {
+                "question": "What was the key shift during the Industrial Revolution?",
+                "answer": "The Industrial Revolution marked a shift from agrarian and manual labor-based economies to industrial and machine-based production."
+            },
+            {
+                "question": "Name two inventions that revolutionized manufacturing during the Industrial Revolution.",
+                "answer": "The steam engine and the spinning jenny were two inventions that revolutionized manufacturing processes during the Industrial Revolution."
+            },
+            {
+                "question": "What social change accompanied the Industrial Revolution?",
+                "answer": "Urbanization accompanied the Industrial Revolution, as people moved from rural areas to cities in search of employment in factories."
+            },
+            {
+                "question": "How did the Industrial Revolution impact economic structures?",
+                "answer": "The Industrial Revolution marked a significant shift in economic structures, transitioning to industrial and machine-based production."
+            }
+        ]
+    },
+    {
+        "topic": "Historical Insights","mark":50,
+        "passage": "The Cold War was a geopolitical tension between the United States and its allies and the Soviet Union and its allies, lasting from the end of World War II in 1945 to the collapse of the Soviet Union in 1991. It was characterized by ideological conflicts, nuclear arms race, and proxy wars. The Cuban Missile Crisis in 1962 brought the two superpowers to the brink of nuclear war. The Cold War had a profound impact on global politics, shaping alliances and conflicts for decades.",
+        "questions": [
+            {
+                "question": "When did the Cold War take place?",
+                "answer": "The Cold War lasted from the end of World War II in 1945 to the collapse of the Soviet Union in 1991."
+            },
+            {
+                "question": "Who were the main parties involved in the Cold War?",
+                "answer": "The main parties involved in the Cold War were the United States and its allies against the Soviet Union and its allies."
+            },
+            {
+                "question": "What were the key features of the Cold War?",
+                "answer": "The Cold War was characterized by ideological conflicts, a nuclear arms race, and proxy wars."
+            },
+            {
+                "question": "What event brought the United States and the Soviet Union to the brink of nuclear war in 1962?",
+                "answer": "The Cuban Missile Crisis in 1962 brought the United States and the Soviet Union to the brink of nuclear war."
+            },
+            {
+                "question": "How did the Cold War impact global politics?",
+                "answer": "The Cold War had a profound impact on global politics, shaping alliances and conflicts for decades."
+            }
+        ]
+    },
+    {
+        "topic": "Historical Insights","mark":70,
+        "passage": "The French Revolution, which began in 1789, marked a period of radical social and political change in France. It was fueled by economic grievances, social inequality, and Enlightenment ideals. The revolution led to the overthrow of the monarchy, the rise of radical political factions, and the Reign of Terror. Ultimately, it paved the way for the rise of Napoleon Bonaparte, who became Emperor of the French and sought to spread revolutionary principles throughout Europe.",
+        "questions": [
+            {
+                "question": "When did the French Revolution begin?",
+                "answer": "The French Revolution began in 1789."
+            },
+            {
+                "question": "What were the main causes of the French Revolution?",
+                "answer": "The French Revolution was fueled by economic grievances, social inequality, and Enlightenment ideals."
+            },
+            {
+                "question": "What were the consequences of the French Revolution?",
+                "answer": "The French Revolution led to the overthrow of the monarchy, the rise of radical political factions, and the Reign of Terror."
+            },
+            {
+                "question": "Who became Emperor of the French after the French Revolution?",
+                "answer": "Napoleon Bonaparte became Emperor of the French after the French Revolution."
+            },
+            {
+                "question": "How did the French Revolution impact Europe?",
+                "answer": "The French Revolution paved the way for the rise of Napoleon Bonaparte, who sought to spread revolutionary principles throughout Europe."
+            }
+        ]
+    },
+    {
+        "topic": "Historical Insights","mark":70,
+        "passage": "The Silk Road was a network of trade routes that connected the East and West, facilitating the exchange of goods, culture, and ideas. It played a crucial role in the development of civilizations along its route. The Silk Road covered vast distances, from China through Central Asia to the Mediterranean. It facilitated the spread of technologies, religions, and cultural practices. Despite its name, the Silk Road involved more than just the trade of silk, encompassing a wide range of commodities.",
+        "questions": [
+            {
+                "question": "What was the Silk Road?",
+                "answer": "The Silk Road was a network of trade routes connecting the East and West, facilitating the exchange of goods, culture, and ideas."
+            },
+            {
+                "question": "What regions did the Silk Road cover?",
+                "answer": "The Silk Road covered vast distances, from China through Central Asia to the Mediterranean."
+            },
+            {
+                "question": "What role did the Silk Road play in the development of civilizations?",
+                "answer": "The Silk Road played a crucial role in the development of civilizations by facilitating the exchange of technologies, religions, and cultural practices."
+            },
+            {
+                "question": "Was the Silk Road limited to the trade of silk?",
+                "answer": "No, the Silk Road involved more than just the trade of silk; it encompassed a wide range of commodities."
+            },
+            {
+                "question": "Why is the Silk Road significant in history?",
+                "answer": "The Silk Road is significant in history for its role in connecting civilizations, fostering cultural exchange, and facilitating trade between the East and West."
+            }
+        ]
+    },
+    {
+        "topic": "Poetry Journey","mark":50,
+        "passage": "Poetry is a form of artistic expression that uses rhythmic and metaphorical language to evoke emotions and convey messages. Unlike prose, poetry often employs structured and heightened language, relying on various literary devices such as rhyme, meter, and symbolism. Poets use their creativity to explore themes, tell stories, and capture the essence of human experiences. Through the beauty of language, poetry has the power to inspire, challenge, and deeply resonate with readers and listeners.",
+        "questions": [
+            {
+                "question": "What is poetry?",
+                "answer": "Poetry is a form of artistic expression that uses rhythmic and metaphorical language to evoke emotions and convey messages."
+            },
+            {
+                "question": "How does poetry differ from prose?",
+                "answer": "Unlike prose, poetry often employs structured and heightened language, utilizing literary devices such as rhyme, meter, and symbolism."
+            },
+            {
+                "question": "What role do literary devices play in poetry?",
+                "answer": "Literary devices, such as rhyme, meter, and symbolism, play a crucial role in enhancing the artistic and emotional impact of poetry."
+            },
+            {
+                "question": "What is the purpose of poetry?",
+                "answer": "The purpose of poetry is to explore themes, tell stories, and capture the essence of human experiences through the creative use of language."
+            },
+            {
+                "question": "How can poetry impact readers and listeners?",
+                "answer": "Through the beauty of language, poetry has the power to inspire, challenge, and deeply resonate with readers and listeners on an emotional level."
+            }
+        ]
+    },
+    {
+        "topic": "Poetry Journey","mark":50,
+        "passage": "Sonnet is a poetic form that originated in Italy and typically consists of 14 lines. It follows a specific rhyme scheme and often explores themes of love, beauty, and mortality. One of the most well-known forms is the Shakespearean or Elizabethan sonnet, characterized by three quatrains and a final rhymed couplet. The structure and constraints of the sonnet form challenge poets to craft their words carefully, creating a powerful and condensed expression of emotion or thought.",
+        "questions": [
+            {
+                "question": "What is a sonnet?",
+                "answer": "A sonnet is a poetic form that originated in Italy and typically consists of 14 lines with a specific rhyme scheme."
+            },
+            {
+                "question": "What themes are commonly explored in sonnets?",
+                "answer": "Sonnets often explore themes of love, beauty, and mortality, providing a focused exploration of these subjects within the constraints of the form."
+            },
+            {
+                "question": "What is the structure of a Shakespearean sonnet?",
+                "answer": "The Shakespearean or Elizabethan sonnet typically consists of three quatrains (four-line stanzas) followed by a final rhymed couplet (two-line stanza)."
+            },
+            {
+                "question": "Why is the sonnet considered a challenging poetic form?",
+                "answer": "The structure and constraints of the sonnet form challenge poets to carefully craft their words, creating a powerful and condensed expression of emotion or thought within a limited space."
+            },
+            {
+                "question": "How did the sonnet form originate?",
+                "answer": "The sonnet form originated in Italy and has since evolved into various structures, with one of the most well-known being the Shakespearean or Elizabethan sonnet."
+            }
+        ]
+    },
+    {
+        "topic": "Poetry Journey","mark":50,
+        "passage": "Haiku is a traditional form of Japanese poetry that consists of three lines with a 5-7-5 syllable count. It often captures moments from nature, emphasizing simplicity, observation, and the changing seasons. Haiku seeks to evoke emotions and paint vivid images with a minimal number of words. The brevity of this poetic form encourages contemplation and a heightened awareness of the present moment.",
+        "questions": [
+            {
+                "question": "What is a haiku?",
+                "answer": "A haiku is a traditional form of Japanese poetry consisting of three lines with a 5-7-5 syllable count."
+            },
+            {
+                "question": "What does haiku often focus on?",
+                "answer": "Haiku often focuses on capturing moments from nature, emphasizing simplicity, observation, and the changing seasons."
+            },
+            {
+                "question": "How many syllables are typically in each line of a haiku?",
+                "answer": "Each line of a haiku typically has a syllable count of 5-7-5, contributing to the concise and structured nature of the form."
+            },
+            {
+                "question": "What is the purpose of haiku?",
+                "answer": "The purpose of haiku is to evoke emotions, paint vivid images, and encourage contemplation with a minimal number of words, embracing simplicity and awareness of the present moment."
+            },
+            {
+                "question": "What cultural origin does haiku have?",
+                "answer": "Haiku is a traditional form of Japanese poetry, reflecting its cultural origin and influence in its themes and structure."
+            }
+        ]
+    },
+    {
+        "topic": "Poetry Journey","mark":70,
+        "passage": "Metaphor is a powerful poetic device that involves making a comparison between two unrelated things, highlighting similarities to create vivid imagery and deepen meaning. Unlike a direct comparison using 'like' or 'as' (simile), a metaphor asserts that one thing is another. Poets use metaphors to convey abstract concepts, emotions, or experiences in a more tangible and accessible way, enriching the layers of interpretation within a poem.",
+        "questions": [
+            {
+                "question": "What is a metaphor in poetry?",
+                "answer": "A metaphor in poetry involves making a comparison between two unrelated things, highlighting similarities to create vivid imagery and deepen meaning."
+            },
+            {
+                "question": "How does a metaphor differ from a simile?",
+                "answer": "Unlike a simile, which uses 'like' or 'as' for comparison, a metaphor asserts that one thing is another, emphasizing a direct and strong connection between the two elements."
+            },
+            {
+                "question": "Why do poets use metaphors?",
+                "answer": "Poets use metaphors to convey abstract concepts, emotions, or experiences in a more tangible and accessible way, enriching the layers of interpretation within a poem."
+            },
+            {
+                "question": "Give an example of a metaphor in poetry.",
+                "answer": "In the poem, the author compares the waves to dancers gracefully moving across the stage, creating a vivid and imaginative image through the use of metaphor."
+            },
+            {
+                "question": "How does metaphor contribute to the depth of a poem?",
+                "answer": "Metaphors contribute to the depth of a poem by adding layers of meaning, creating vivid imagery, and allowing readers to engage with abstract concepts on a more tangible level."
+            }
+        ]
+    },
+    {
+        "topic": "Poetry Journey","mark":70,
+        "passage": "Free verse is a form of poetry that does not follow a specific rhyme scheme or meter. Unlike traditional forms with strict structural elements, free verse allows poets greater freedom in expressing their thoughts and emotions. Poets using free verse focus on the natural cadence of language, relying on rhythm and word choice to create a unique and impactful poetic style. This form of poetry became popular in the 20th century as poets sought to break away from conventional constraints.",
+        "questions": [
+            {
+                "question": "What is free verse in poetry?",
+                "answer": "Free verse is a form of poetry that does not follow a specific rhyme scheme or meter, providing poets with greater freedom in expressing their thoughts and emotions."
+            },
+            {
+                "question": "How does free verse differ from traditional forms of poetry?",
+                "answer": "Unlike traditional forms with strict structural elements, free verse allows poets to focus on the natural cadence of language, relying on rhythm and word choice for expression."
+            },
+            {
+                "question": "Why did free verse become popular in the 20th century?",
+                "answer": "Free verse became popular in the 20th century as poets sought to break away from conventional constraints, embracing a more liberated and individualistic approach to poetic expression."
+            },
+            {
+                "question": "What elements do poets using free verse emphasize?",
+                "answer": "Poets using free verse emphasize the natural cadence of language, relying on rhythm and word choice to create a unique and impactful poetic style."
+            },
+            {
+                "question": "How does the absence of a rhyme scheme contribute to the impact of free verse?",
+                "answer": "The absence of a rhyme scheme in free verse contributes to its impact by allowing poets greater freedom and flexibility in expression, breaking away from traditional constraints and fostering a more organic flow of language."
+            }
+        ]
+    },
+    {
+        "topic": "story","mark":50,
+        "passage": "Once upon a time in a quaint village, there lived a curious young girl named Alice. One day, while exploring the enchanted forest near her home, she stumbled upon a mysterious portal. Without hesitation, Alice stepped through the portal, embarking on a magical adventure filled with talking creatures, hidden realms, and unexpected friendships.",
+        "questions": [
+            {
+                "question": "Who is the main character in the story?",
+                "answer": "The main character in the story is a curious young girl named Alice."
+            },
+            {
+                "question": "What did Alice discover while exploring the enchanted forest?",
+                "answer": "While exploring the enchanted forest, Alice stumbled upon a mysterious portal."
+            },
+            {
+                "question": "What happened when Alice stepped through the portal?",
+                "answer": "Upon stepping through the portal, Alice embarked on a magical adventure filled with talking creatures, hidden realms, and unexpected friendships."
+            },
+            {
+                "question": "Where does the story take place?",
+                "answer": "The story takes place in a quaint village and an enchanted forest near Alice's home."
+            },
+            {
+                "question": "What adjective best describes Alice?",
+                "answer": "Alice is described as a curious young girl in the story."
+            }
+        ]
+    },
+    {
+        "topic": "story","mark":0,
+        "passage": "In the bustling city of Metropolis, a brilliant inventor named Alex created a groundbreaking invention - a device that could manipulate time. However, when a villainous character stole the invention, chaos ensued. Now, Alex must race against time to retrieve the device and save the city from impending disaster.",
+        "questions": [
+            {
+                "question": "What is the name of the city in the story?",
+                "answer": "The city in the story is called Metropolis."
+            },
+            {
+                "question": "What did the brilliant inventor Alex create?",
+                "answer": "Alex created a groundbreaking invention - a device that could manipulate time."
+            },
+            {
+                "question": "Who stole the invention in the story?",
+                "answer": "A villainous character stole the invention in the story."
+            },
+            {
+                "question": "What is the central conflict in the story?",
+                "answer": "The central conflict in the story revolves around Alex racing against time to retrieve the stolen invention and save the city from impending disaster."
+            },
+            {
+                "question": "What adjective best describes Alex?",
+                "answer": "Alex is described as a brilliant inventor in the story."
+            }
+        ]
+    },
+    {
+        "topic": "story","mark":50,
+        "passage": "On a distant planet, an unlikely hero named Zara discovered a long-lost prophecy foretelling an impending cosmic war. Armed with a mysterious artifact, Zara sets out on a perilous journey to unite the warring factions and prevent the prophecy from plunging the universe into darkness.",
+        "questions": [
+            {
+                "question": "Where does the story take place?",
+                "answer": "The story takes place on a distant planet."
+            },
+            {
+                "question": "Who is the unlikely hero in the story?",
+                "answer": "The unlikely hero in the story is named Zara."
+            },
+            {
+                "question": "What did Zara discover on the distant planet?",
+                "answer": "Zara discovered a long-lost prophecy foretelling an impending cosmic war."
+            },
+            {
+                "question": "What does Zara use to embark on the perilous journey?",
+                "answer": "Zara uses a mysterious artifact to embark on the perilous journey."
+            },
+            {
+                "question": "What is the overarching goal of Zara in the story?",
+                "answer": "Zara's overarching goal in the story is to unite the warring factions and prevent the prophecy from plunging the universe into darkness."
+            }
+        ]
+    },
+    {
+        "topic": "story","mark":70,
+        "passage": "In a medieval kingdom, a skilled archer named Tristan finds himself entangled in a web of political intrigue and forbidden love. As the kingdom faces external threats, Tristan must navigate loyalty, betrayal, and his own heart to protect those he holds dear.",
+        "questions": [
+            {
+                "question": "Where does the story take place?",
+                "answer": "The story takes place in a medieval kingdom."
+            },
+            {
+                "question": "Who is the main character in the story?",
+                "answer": "The main character in the story is a skilled archer named Tristan."
+            },
+            {
+                "question": "What challenges does Tristan face in the story?",
+                "answer": "Tristan faces challenges of political intrigue and forbidden love in the story."
+            },
+            {
+                "question": "What external threats does the kingdom face?",
+                "answer": "The kingdom faces external threats that contribute to the challenges in the story."
+            },
+            {
+                "question": "What must Tristan navigate in the story?",
+                "answer": "Tristan must navigate loyalty, betrayal, and his own heart in the story."
+            }
+        ]
+    },
+    {
+        "topic": "story","mark":70,
+        "passage": "Amelia, a young aspiring astronaut, discovers a hidden portal to a futuristic world on the moon. In this advanced society, she uncovers secrets about the universe, encounters extraterrestrial beings, and learns that her destiny is intricately linked to the balance of cosmic forces. Now, Amelia must make choices that will determine the fate of both worlds.",
+        "questions": [
+            {
+                "question": "Who is the main character in the story?",
+                "answer": "The main character in the story is Amelia, a young aspiring astronaut."
+            },
+            {
+                "question": "Where does Amelia discover the hidden portal?",
+                "answer": "Amelia discovers the hidden portal on the moon."
+            },
+            {
+                "question": "What does Amelia uncover in the futuristic world?",
+                "answer": "In the futuristic world, Amelia uncovers secrets about the universe, encounters extraterrestrial beings, and learns about her destiny."
+            },
+            {
+                "question": "What is Amelia's destiny linked to in the story?",
+                "answer": "Amelia's destiny is intricately linked to the balance of cosmic forces in the story."
+            },
+            {
+                "question": "What choices does Amelia have to make in the story?",
+                "answer": "Amelia must make choices that will determine the fate of both the futuristic world and her own."
+            }
+        ]
+    },
+    {
+        "topic": "medieval history","mark":50,
+        "passage": "The medieval period, also known as the Middle Ages, spanned from the 5th to the late 15th century. This era witnessed significant historical events such as the fall of the Western Roman Empire, the rise of feudalism, and the Crusades. Notable figures like Charlemagne and Joan of Arc played crucial roles in shaping the medieval world.",
+        "questions": [
+            {
+                "question": "What time frame does the medieval period cover?",
+                "answer": "The medieval period, also known as the Middle Ages, spanned from the 5th to the late 15th century."
+            },
+            {
+                "question": "What were some key events in medieval history?",
+                "answer": "Medieval history witnessed events such as the fall of the Western Roman Empire, the rise of feudalism, and the Crusades."
+            },
+            {
+                "question": "Who were some notable figures in medieval history?",
+                "answer": "Notable figures in medieval history include Charlemagne and Joan of Arc, who played crucial roles in shaping the medieval world."
+            },
+            {
+                "question": "What is feudalism, and how did it characterize the medieval period?",
+                "answer": "Feudalism was a social and economic system that characterized the medieval period, involving a hierarchical structure of land ownership and obligations."
+            },
+            {
+                "question": "What role did the Crusades play in medieval history?",
+                "answer": "The Crusades were a series of religious wars that had a significant impact on medieval history, involving European Christians' attempts to reclaim the Holy Land from Islamic rule."
+            }
+        ]
+    },
+    {
+        "topic": "medieval history","mark":50,
+        "passage": "During the medieval era, castles played a crucial role in defense and governance. These fortified structures were often strategically located, serving as both military strongholds and centers of administration. The architectural marvels of medieval castles reflect the technological and strategic advancements of the time.",
+        "questions": [
+            {
+                "question": "What role did castles play in medieval society?",
+                "answer": "Castles in medieval society played a crucial role in defense, governance, and as military strongholds and administrative centers."
+            },
+            {
+                "question": "How were medieval castles strategically located?",
+                "answer": "Medieval castles were strategically located to maximize their defensive capabilities, often situated in key positions for military advantage."
+            },
+            {
+                "question": "What do the architectural features of medieval castles reflect?",
+                "answer": "The architectural features of medieval castles reflect the technological and strategic advancements of the time, showcasing the ingenuity of medieval builders."
+            },
+            {
+                "question": "Who were the key figures involved in medieval castle construction?",
+                "answer": "Medieval castle construction involved skilled architects, engineers, and laborers who worked under the direction of rulers, nobles, or military leaders."
+            },
+            {
+                "question": "In what ways did the design of medieval castles evolve over time?",
+                "answer": "The design of medieval castles evolved over time, incorporating new defensive technologies and adapting to changing military strategies."
+            }
+        ]
+    },
+    {
+        "topic": "medieval history","mark":50,
+        "passage": "The Magna Carta, signed in 1215, is a foundational document in medieval English history. It was a crucial step in establishing limitations on the power of the monarchy and asserting the rights of nobles. The principles outlined in the Magna Carta laid the groundwork for the development of constitutional governance.",
+        "questions": [
+            {
+                "question": "When was the Magna Carta signed, and why is it significant?",
+                "answer": "The Magna Carta was signed in 1215 and is significant for establishing limitations on the power of the monarchy and asserting the rights of nobles in medieval English history."
+            },
+            {
+                "question": "What principles were outlined in the Magna Carta?",
+                "answer": "The Magna Carta outlined principles that laid the groundwork for constitutional governance, emphasizing limitations on the monarchy and the protection of nobles' rights."
+            },
+            {
+                "question": "How did the Magna Carta impact medieval English society?",
+                "answer": "The Magna Carta had a profound impact on medieval English society by introducing legal principles that shaped the relationship between rulers and nobility, contributing to the development of constitutional governance."
+            },
+            {
+                "question": "Who were the key figures involved in the creation of the Magna Carta?",
+                "answer": "Key figures involved in the creation of the Magna Carta included King John of England and a group of rebellious barons who sought to limit the monarch's arbitrary powers."
+            },
+            {
+                "question": "What is the lasting legacy of the Magna Carta?",
+                "answer": "The lasting legacy of the Magna Carta is its influence on the development of constitutional governance and the protection of individual rights, serving as a foundational document in legal history."
+            }
+        ]
+    },
+    {
+        "topic": "medieval history","mark":70,
+        "passage": "The Black Death, a devastating pandemic that swept through Europe in the 14th century, had profound and far-reaching effects on medieval society. With estimates of up to 50 million deaths, the Black Death led to social, economic, and cultural upheavals, shaping the course of medieval history and leaving a lasting impact on subsequent generations.",
+        "questions": [
+            {
+                "question": "What was the Black Death, and when did it occur?",
+                "answer": "The Black Death was a devastating pandemic that swept through Europe in the 14th century, causing widespread death and social upheaval."
+            },
+            {
+                "question": "How did the Black Death impact medieval society?",
+                "answer": "The Black Death had profound effects on medieval society, leading to social, economic, and cultural upheavals that shaped the course of medieval history."
+            },
+            {
+                "question": "What were the estimated death toll and scale of the Black Death?",
+                "answer": "The Black Death resulted in an estimated death toll of up to 50 million people, making it one of the deadliest pandemics in human history."
+            },
+            {
+                "question": "In what ways did the Black Death influence subsequent generations?",
+                "answer": "The Black Death left a lasting impact on subsequent generations by shaping societal structures, economic systems, and cultural attitudes in the aftermath of the pandemic."
+            },
+            {
+                "question": "How did medieval societies respond to the challenges posed by the Black Death?",
+                "answer": "Medieval societies responded to the challenges posed by the Black Death through various means, including changes in labor practices, economic adaptations, and cultural shifts."
+            }
+        ]
+    },
+    {
+        "topic": "medieval history","mark":70,
+        "passage": "The Hundred Years' War, lasting from 1337 to 1453, was a series of conflicts between the Kingdom of England and the Kingdom of France. This prolonged war had a significant impact on the political, social, and economic landscapes of both nations. Notable events include the Battle of Agincourt and the role of Joan of Arc in the conflict.",
+        "questions": [
+            {
+                "question": "When did the Hundred Years' War take place, and who were the major parties involved?",
+                "answer": "The Hundred Years' War took place from 1337 to 1453 and involved conflicts between the Kingdom of England and the Kingdom of France as the major parties."
+            },
+            {
+                "question": "What were the key events in the Hundred Years' War?",
+                "answer": "Key events in the Hundred Years' War include the Battle of Agincourt and the notable role of Joan of Arc in the conflict."
+            },
+            {
+                "question": "How did the Hundred Years' War impact the political landscape of England and France?",
+                "answer": "The Hundred Years' War had a significant impact on the political landscape of both England and France, influencing power dynamics and shaping the relationships between the two nations."
+            },
+            {
+                "question": "What role did Joan of Arc play in the Hundred Years' War?",
+                "answer": "Joan of Arc played a notable role in the Hundred Years' War, inspiring French forces and contributing to key victories, though her involvement ultimately led to her capture and execution."
+            },
+            {
+                "question": "What were the long-term consequences of the Hundred Years' War?",
+                "answer": "The Hundred Years' War had long-term consequences, including changes in military tactics, shifts in political alliances, and the emergence of nationalism in both England and France."
+            }
+        ]
+    },
+    {
+        "topic": "biology","mark":50,
+        "passage": "Genetic variation is a key concept in biology, referring to the differences in DNA sequences among individuals of the same species. This diversity arises through processes such as mutation, recombination, and genetic drift. Genetic variation is essential for the adaptation and evolution of populations, as it provides the raw material for natural selection to act upon.",
+        "questions": [
+            {
+                "question": "What is genetic variation in biology?",
+                "answer": "Genetic variation in biology refers to the differences in DNA sequences among individuals of the same species, essential for adaptation and evolution."
+            },
+            {
+                "question": "How does genetic variation arise?",
+                "answer": "Genetic variation arises through processes such as mutation, recombination, and genetic drift in populations."
+            },
+            {
+                "question": "Why is genetic variation important for populations?",
+                "answer": "Genetic variation is important for populations as it provides the raw material for natural selection to act upon, facilitating adaptation and evolution."
+            },
+            {
+                "question": "What are the contributing processes to genetic variation?",
+                "answer": "The contributing processes to genetic variation include mutation, recombination, and genetic drift."
+            },
+            {
+                "question": "How does genetic variation contribute to the adaptability of a species?",
+                "answer": "Genetic variation contributes to the adaptability of a species by providing a diverse pool of traits for natural selection to act upon, promoting survival and adaptation."
+            }
+        ]
+    },
+    {
+        "topic": "biology","mark":50,
+        "passage": "Photosynthesis is a fundamental process in biology, occurring in the chloroplasts of plant cells. During photosynthesis, light energy is converted into chemical energy, stored in the form of glucose. The overall reaction involves the absorption of carbon dioxide and the release of oxygen, playing a crucial role in the carbon cycle and the production of organic compounds.",
+        "questions": [
+            {
+                "question": "What is photosynthesis in biology?",
+                "answer": "Photosynthesis in biology is the process occurring in the chloroplasts of plant cells, where light energy is converted into chemical energy and stored as glucose."
+            },
+            {
+                "question": "Where does photosynthesis take place?",
+                "answer": "Photosynthesis takes place in the chloroplasts of plant cells."
+            },
+            {
+                "question": "What is the overall reaction of photosynthesis?",
+                "answer": "The overall reaction of photosynthesis involves the absorption of carbon dioxide and the release of oxygen, contributing to the carbon cycle and the production of organic compounds."
+            },
+            {
+                "question": "What role does photosynthesis play in the carbon cycle?",
+                "answer": "Photosynthesis plays a crucial role in the carbon cycle by absorbing carbon dioxide during the process, contributing to the balance of atmospheric gases."
+            },
+            {
+                "question": "How is the energy from photosynthesis stored?",
+                "answer": "The energy from photosynthesis is stored in the form of glucose, serving as a chemical energy source for the plant and other organisms in the food chain."
+            }
+        ]
+    },
+    {
+        "topic": "biology","mark":50,
+        "passage": "Cell division is a fundamental process in biology, involving the reproduction of cells. The two main types of cell division are mitosis, responsible for the growth and maintenance of somatic cells, and meiosis, which produces gametes for sexual reproduction. Both processes are essential for the continuity of life and the transmission of genetic material.",
+        "questions": [
+            {
+                "question": "What is cell division in biology?",
+                "answer": "Cell division in biology is the fundamental process involving the reproduction of cells, essential for the growth, maintenance, and reproduction of organisms."
+            },
+            {
+                "question": "What are the two main types of cell division?",
+                "answer": "The two main types of cell division are mitosis, responsible for the growth and maintenance of somatic cells, and meiosis, which produces gametes for sexual reproduction."
+            },
+            {
+                "question": "What is the purpose of mitosis?",
+                "answer": "Mitosis serves the purpose of the growth and maintenance of somatic cells, ensuring the continuity of the organism's structure and function."
+            },
+            {
+                "question": "What is the purpose of meiosis?",
+                "answer": "Meiosis serves the purpose of producing gametes for sexual reproduction, contributing to genetic diversity and the formation of offspring."
+            },
+            {
+                "question": "Why is cell division essential for the continuity of life?",
+                "answer": "Cell division is essential for the continuity of life as it ensures the growth, repair, and reproduction of organisms, maintaining the integrity of their genetic material."
+            }
+        ]
+    },
+    {
+        "topic": "biology","mark":70,
+        "passage": "The immune system is a complex network of cells and proteins that defends the body against pathogens. It includes the innate immune system, providing immediate but nonspecific defense, and the adaptive immune system, offering specific and long-lasting protection. Immunization is a vital tool to enhance the immune response and prevent infectious diseases.",
+        "questions": [
+            {
+                "question": "What is the immune system in biology?",
+                "answer": "The immune system in biology is a complex network of cells and proteins that defends the body against pathogens, ensuring protection against infections and diseases."
+            },
+            {
+                "question": "What are the two main components of the immune system?",
+                "answer": "The immune system has two main components: the innate immune system, providing immediate but nonspecific defense, and the adaptive immune system, offering specific and long-lasting protection."
+            },
+            {
+                "question": "How does the innate immune system function?",
+                "answer": "The innate immune system functions by providing immediate, nonspecific defense against pathogens, acting as the first line of defense in the body."
+            },
+            {
+                "question": "What is the role of the adaptive immune system?",
+                "answer": "The adaptive immune system plays a role in offering specific and long-lasting protection against pathogens, contributing to immunological memory and enhanced defense."
+            },
+            {
+                "question": "Why is immunization important in biology?",
+                "answer": "Immunization is important in biology as it is a vital tool to enhance the immune response, creating immunity and preventing infectious diseases in individuals and populations."
+            }
+        ]
+    },
+    {
+        "topic": "biology","mark":70,
+        "passage": "Ecology is the scientific study of the interactions between organisms and their environments. It encompasses various levels, including individual organisms, populations, communities, and ecosystems. Ecologists examine the relationships between living organisms and their surroundings, exploring topics such as biodiversity, energy flow, and nutrient cycling.",
+        "questions": [
+            {
+                "question": "What is ecology in biology?",
+                "answer": "Ecology in biology is the scientific study of the interactions between organisms and their environments, examining relationships at various levels from individual organisms to ecosystems."
+            },
+            {
+                "question": "What are the different levels of ecological study?",
+                "answer": "Ecological study encompasses various levels, including individual organisms, populations, communities, and ecosystems, providing a comprehensive understanding of the interconnectedness of life."
+            },
+            {
+                "question": "What do ecologists examine in their studies?",
+                "answer": "Ecologists examine the relationships between living organisms and their surroundings, exploring topics such as biodiversity, energy flow, and nutrient cycling."
+            },
+            {
+                "question": "Why is biodiversity an important focus in ecology?",
+                "answer": "Biodiversity is an important focus in ecology because it reflects the variety of life forms in an ecosystem, contributing to its stability, resilience, and overall health."
+            },
+            {
+                "question": "How does ecology contribute to our understanding of environmental issues?",
+                "answer": "Ecology contributes to our understanding of environmental issues by investigating the interactions between organisms and their environments, providing insights into the impacts of human activities and potential conservation strategies."
+            }
+        ]
+    }
+]
